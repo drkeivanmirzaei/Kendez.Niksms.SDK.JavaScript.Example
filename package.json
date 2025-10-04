@@ -1,0 +1,33 @@
+{
+  "name": "niksms-sdk-javascript-examples",
+  "version": "1.0.0",
+  "description": "Simple examples for Kendez NikSms JavaScript SDK",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "examples": "node simple_examples.js",
+    "send-single": "node send_single_sms.js",
+    "send-group": "node send_group_sms.js",
+    "send-otp": "node send_otp.js",
+    "send-ptp": "node send_ptp_sms.js",
+    "get-balance": "node get_balance.js",
+    "get-expire": "node get_panel_expire_date.js",
+    "check-status": "node check_status.js",
+    "grpc-example": "node grpc_example.js"
+  },
+  "dependencies": {
+    "niksms-sdk": "^1.2.0"
+  },
+  "keywords": [
+    "niksms",
+    "sms",
+    "javascript",
+    "nodejs",
+    "examples"
+  ],
+  "author": "Kendez Team <info.woop@kendez.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
